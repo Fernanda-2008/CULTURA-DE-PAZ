@@ -1,0 +1,100 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #ffe29f, #ffa99f);
+  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+  animation: fadeInBody 1s ease-in;
+}
+
+@keyframes fadeInBody {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+header {
+  background: linear-gradient(to right, #ff6f61, #de4463);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  animation: slideDown 0.8s ease-out;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+section {
+  padding: 25px;
+  border-bottom: 2px dashed #ffb347;
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  margin: 20px;
+  animation: fadeInSection 1s ease-in-out;
+}
+
+@keyframes fadeInSection {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+h2 {
+  color: #d7263d;
+  font-size: 1.8em;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+ul {
+  list-style-type: circle;
+  padding-left: 25px;
+  color: #34495e;
+}
+
+a {
+  color: #d7263d;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+a:hover {
+  color: #ff6f61;
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+
+footer {
+  background: linear-gradient(to right, #de4463, #ff6f61);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.95em;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+/* Estilo para cartel */
+.cartel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+  margin: 30px 0;
+}
+
+.cartel-img {
+  width: 60%;
+  max-width: 420px;
+  border: 8px solid rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  transform: rotateX(8deg) rotateY(-8deg) scale(1.05);
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.cartel-img:hover {
+  transform: rotateX(0deg) rotateY(0deg) scale(1.1);
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.4);
+}
